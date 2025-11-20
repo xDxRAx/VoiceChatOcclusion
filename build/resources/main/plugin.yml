@@ -1,0 +1,6 @@
+name: VoiceChatOcclusion
+version: '1.0'
+main: org.doraji.voiceChatOcclusion.VoiceChatOcclusion
+api-version: '1.21'
+depend: [ voicechat ]
+description: 시야 안의 플레이어의 소리만 듣게 하는 Simple Voice Chat의 애드온입니다.
